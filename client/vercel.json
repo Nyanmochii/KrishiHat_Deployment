@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-SERVER-PROJECT.vercel.app/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://krishihatv3-server.vercel.app/api/:path*" }
   ]
 }
